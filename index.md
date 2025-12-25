@@ -18,7 +18,7 @@ Subscribe to our [Youtube channel](https://www.youtube.com/channel/UC5s3mtC08dY6
 
 
 ## Participation
-The Open Web Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. 
+The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. 
 
 Everyone is welcome to join our chapter meetings, members and non-members. OWASP Sibiu Chapter meetings / events are free and open, so please jump in !
 
